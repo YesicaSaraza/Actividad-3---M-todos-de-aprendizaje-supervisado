@@ -12,3 +12,4 @@ Inteligencia Artificial
 Docente: 
 Joaquín Sánchez 
 Diciembre 2026 
+Link Actividad 2:https://github.com/YesicaSaraza/Actividad-2-B-squedaYSistemasBasadosEnReglas/blob/main/src/ruta_inteligente.py
